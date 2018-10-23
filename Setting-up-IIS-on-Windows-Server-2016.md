@@ -6,3 +6,4 @@ After the installation finishes, then add the following roles and features:
 
 ![Adding Roles (second time)](https://github.com/expertchoice/selfhost-setup/blob/master/Roles%202.png)
 
+**Next:** Acquire your server's certificate [encoded value and thumbprint](https://github.com/expertchoice/selfhost-setup/wiki/Machine-Certificates)
