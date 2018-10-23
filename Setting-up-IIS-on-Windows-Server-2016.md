@@ -1,0 +1,2 @@
+Use Server Manager to add roles and features to enable IIS and the necessary components.  From a fresh Windows Server 2016 you will need to run through the process twice, as some of the features are not available until the required components have been installed.  Whenever the wizard prompts you to install required features, accept the default.  First select **Web Server (IIS)** and then marked roles as shown below:
+
