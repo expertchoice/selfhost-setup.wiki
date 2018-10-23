@@ -2,4 +2,7 @@ Use Server Manager to add roles and features to enable IIS and the necessary com
 
 ![Adding Roles (first time)](https://github.com/expertchoice/selfhost-setup/blob/master/Roles%201.png)
 
+After the installation finishes, then add the following roles and features:
+
 ![Adding Roles (second time)](https://github.com/expertchoice/selfhost-setup/blob/master/Roles%202.png)
+
