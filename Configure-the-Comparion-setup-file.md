@@ -73,3 +73,5 @@ To install Comparion, make sure you save `setup.ini`, and then open a Powershell
 When receiving an update, you can simply unzip the package you received next to your current version.  Manually copy over the values you entered from your existing `setup.ini` file to the new one.  Or use a program like WinMerge which allows you to see the differences and copy them over.  Make sure you don't overwrite either of the `INFO_` settings, as that will display the wrong software version.
 
 **Next:** [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
+
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
