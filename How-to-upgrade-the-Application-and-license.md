@@ -24,6 +24,6 @@ This will unregister the previous installed application and register the new one
 
 ### Installing a new license
 
-The process for installing a new license is the same as when you [installed your initial license](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license#installing-a-new-license-file).
+The process for installing a new license is the same as when you [installed your initial license](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license#installing-a-new-license-file).  Don't forget to install the new license to all of your existing workgroups, but also your **system workgroup**.
 
 [Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
