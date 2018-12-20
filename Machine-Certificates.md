@@ -16,3 +16,5 @@ Next, double click the certificate in the snap-ip to open the certificate proper
 Take both of these values and replace the blank entries in `setup.ini` under the `[setup]' section.
 
 **Next:** [Configure and install Comparion](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file)
+
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
