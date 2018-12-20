@@ -11,8 +11,8 @@ After you've configured your IIS and SQL Server, you need to extract the Compari
 
 >     C:\Websites
 >         5.70.016.32132PS-SH
->         5.70.016.33618PS-SH
->         5.70.016.44351PS-SH
+>         5.70.026.33618PS-SH
+>         5.70.116.44351PS-SH
 
 
 **Next:** [Setup IIS by using the Server Manager to add roles and features](https://github.com/expertchoice/selfhost-setup/wiki/Setting-up-IIS-on-Windows-Server-2016)
