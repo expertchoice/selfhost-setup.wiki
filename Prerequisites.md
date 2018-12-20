@@ -7,4 +7,6 @@ You can use any version of SQL Server, including SQL Express.  Regardless of whi
 
 You should use a "mixed mode" install, which will allow you to access the server with either _Windows Authentication_ which doesn't require you to specify a username or password in the Comparion configuration file, or _SQL Server Authentication_ which allows you to specify a username and password.  Both methods should work however, we've noticed that due to various network policies, Windows Authentication is more problematic to use.
 
-**Next:** [Configure and install Comparion](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file)
+**Next:** [Setup IIS by using the Server Manager to add roles and features](https://github.com/expertchoice/selfhost-setup/wiki/Setting-up-IIS-on-Windows-Server-2016)
+
+
