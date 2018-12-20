@@ -1,0 +1,8 @@
+### Comparion prerequisites
+
+* Windows Server 2012 R2 (and above)
+* SQL Server 2012 (and above)
+
+You can use any version of SQL Server, including SQL Express.  Regardless of which version you choose, we **strongly recommend** you choose to install a "default" instance over a "named instance".  A default instance is accessed just by using the machine name, e.g. **acme-sql-server** would be accessed with _SQL Management Studio_ by entering **acme-sql-server** into the **server name** field.  A named instance would be accessed by entering **acme-sql-server\SQLExpress**.
+
+You should use a "mixed mode" install, which will allow you to access the server with either _Windows Authentication_ which doesn't require you to specify a username or password in the Comparion configuration file, or _SQL Server Authentication_ which allows you to specify a username and password.  Both methods should work however, we've noticed that due to various network policies, Windows Authentication is more problematic to use.
