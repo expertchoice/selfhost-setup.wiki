@@ -9,4 +9,4 @@ You should use a "mixed mode" install, which will allow you to access the server
 
 **Next:** [Setup IIS by using the Server Manager to add roles and features](https://github.com/expertchoice/selfhost-setup/wiki/Setting-up-IIS-on-Windows-Server-2016)
 
-
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
