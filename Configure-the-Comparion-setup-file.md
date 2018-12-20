@@ -59,6 +59,7 @@
     DatabaseEdition=
     DatabaseServiceLevel=
     SqlServerName=
+    ServerIP=
     WCERT_CERTFILE=
     WCERT_CERTPASSWORD=
     CTier=
