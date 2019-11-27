@@ -4,7 +4,7 @@ Comparion Self Host Setup Instructions - Set up Comparion for Use
 a.	For example, Subdomain.PrimaryDomain.TopLevelDomain/install
 3.	Press Enter; the Install Databases page will display
 4.	Click the Create Database(s) button; it will take a few seconds to create the databases
-5.	After the databases are created, click the Comparion logo at upper left
+5.	After the databases are created, click the Comparion logo at upper left</br>
 a.	Ignore the “license key not found” error
 b.	Login as admin using the default password admin
 i.	Instructions for changing the default admin password are below
