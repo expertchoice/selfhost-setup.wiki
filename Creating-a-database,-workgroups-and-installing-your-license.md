@@ -1,12 +1,12 @@
 Comparion Self Host Setup Instructions - Set up Comparion for Use
 1.	Open up a browser and browse to the URL you specified for your Comparion installation in the previous step, “Configure the Comparion setup file”.
-2.	In the URL, remove anything after the single forward slash / with the word install
+2.	In the URL, remove anything after the single forward slash / with the word install<br>
 a.	For example, Subdomain.PrimaryDomain.TopLevelDomain/install
 3.	Press Enter; the Install Databases page will display
 4.	Click the Create Database(s) button; it will take a few seconds to create the databases
 5.	After the databases are created, click the Comparion logo at upper left<br>
-a.	Ignore the “license key not found” error
-b.	Login as admin using the default password admin
+a.	Ignore the “license key not found” error<br>
+b.	Login as admin using the default password admin<br>
 i.	Instructions for changing the default admin password are below
 6.	Select the System Workgroup to open the fold and choose License
 7.	Click the Edit Workgroup button
