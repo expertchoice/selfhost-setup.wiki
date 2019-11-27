@@ -1,4 +1,3 @@
-Comparion Self Host Setup Instructions - Set up Comparion for Use
 1.	Open up a browser and browse to the URL you specified for your Comparion installation in the previous step, “Configure the Comparion setup file”.
 2.	In the URL, remove anything after the single forward slash / with the word install<br>
 a.	For example, Subdomain.PrimaryDomain.TopLevelDomain/install
