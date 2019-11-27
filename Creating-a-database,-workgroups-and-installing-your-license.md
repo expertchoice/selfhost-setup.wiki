@@ -32,7 +32,7 @@ a.	You can choose to Generate a Random Password, which will be emailed to the Wo
 b.	You can choose to manually set a password.
 20.	Comparion is now set up for use. The workgroup manager can log in and add additional participants, models, etc.
 
-
+To change the admin password, while logged in as admin, from the System Manager drop-down at upper right, choose Personal Settings and specify a new password or click the Generate link to have one generated for you. Make sure you save the new admin password somewhere you’ll be able to find it if needed.
 
 **Next:** [How to upgrade the Application and license](https://github.com/expertchoice/selfhost-setup/wiki/How-to-upgrade-the-Application-and-license)
 
