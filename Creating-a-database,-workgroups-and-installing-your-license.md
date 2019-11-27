@@ -7,7 +7,7 @@ a.	For example, Subdomain.PrimaryDomain.TopLevelDomain/install
 5.	After the databases are created, click the Comparion logo at upper left<br>
 a.	Ignore the “license key not found” error<br>
 b.	Login as admin using the default password admin<br>
-&nbsp i.	Instructions for changing the default admin password are below
+&nbsp; i.	Instructions for changing the default admin password are below
 6.	Select the System Workgroup to open the fold and choose License
 7.	Click the Edit Workgroup button
 8.	Click the Choose File button and browse to where you saved your license file and select it
