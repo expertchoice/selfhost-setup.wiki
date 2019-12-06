@@ -1,4 +1,4 @@
-*** New Installations
+*** ## New Installations
 1. [Comparion installation prerequisites](https://github.com/expertchoice/selfhost-setup/wiki/Prerequisites)
 2. Setup IIS by using the Server Manager to [add roles and features](https://github.com/expertchoice/selfhost-setup/wiki/Setting-up-IIS-on-Windows-Server-2016)
 3. Acquire your server's certificate [encoded value and thumbprint](https://github.com/expertchoice/selfhost-setup/wiki/Machine-Certificates)
@@ -6,6 +6,6 @@
 5. [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
 
 
-*** Existing Installations<br>
+*** ## Existing Installations<br>
 1. [How to upgrade the Application and license](https://github.com/expertchoice/selfhost-setup/wiki/How-to-upgrade-the-Application-and-license)<br>
 2. [How to apply a new license file (not part of initial install)](https://github.com/expertchoice/selfhost-setup/wiki/7.-How-to-apply-a-new-license-file)
