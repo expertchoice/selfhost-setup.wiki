@@ -9,3 +9,6 @@
 **Existing Installations**
 1. [Upgrade the Application](https://github.com/expertchoice/selfhost-setup/wiki/How-to-upgrade-the-Application)<br>
 2. [Apply a new license file](https://github.com/expertchoice/selfhost-setup/wiki/7.-How-to-apply-a-new-license-file)
+
+**New or Existing Installations**
+1. [Change Admin password](https://github.com/expertchoice/selfhost-setup/wiki/How-to-upgrade-the-Application)
