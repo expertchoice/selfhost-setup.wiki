@@ -22,8 +22,9 @@ Verify the information in this setup file is correct, including the the value **
 
 This will unregister the previous installed application and register the new one.  Open the site to verify the correct version appears in the lower corner of the system.  If you are getting a message in the center of the screen in a red color about the database needs updating, login to the system with the **admin** account.  After logging in, navigate to the installation page.  This is done by adding "/install" to the end of your URL.  So if your application resides at http://comparion.example.com, navigate to http://comparion.example.com/install.  You will see one or more checkboxes **that are not grayed out** indicating patches that need to be executed.  Select the first enabled checkbox, then press the **Apply Patches** button at the bottom of the screen.  Repeat this process until there are no more selectable checkboxes.  Click the **Return** button at the bottom right corner of the screen.  You should now be at the application home page and the red message about the database should be gone. 
 
+**Next:** [Applying a new license file](https://github.com/expertchoice/selfhost-setup/wiki/How-to-upgrade-the-Application-and-license)
+
 ### Installing a new license
 
-The process for installing a new license is the same as when you [installed your initial license](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license#installing-a-new-license-file).  Don't forget to install the new license to all of your existing workgroups, but also your **system workgroup**.
 
 [Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
