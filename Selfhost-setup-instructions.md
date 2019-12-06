@@ -4,4 +4,4 @@
 4. [Configure and install Comparion](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file)
 5. [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
 6. [How to upgrade the Application and license](https://github.com/expertchoice/selfhost-setup/wiki/How-to-upgrade-the-Application-and-license)
-6. [How to apply a new license file (not part of initial install)](https://github.com/expertchoice/selfhost-setup/wiki/How-to-upgrade-the-Application-and-license)
+6. [How to apply a new license file (not part of initial install)](https://github.com/expertchoice/selfhost-setup/wiki/7.-How-to-apply-a-new-license-file)
