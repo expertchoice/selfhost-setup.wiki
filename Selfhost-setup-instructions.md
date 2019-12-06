@@ -12,4 +12,4 @@
 <br>
 
 **New or Existing Installations**
-1. [Change Admin password](https://github.com/expertchoice/selfhost-setup/wiki/How-to-upgrade-the-Application)
+1. [Change Admin password](https://github.com/expertchoice/selfhost-setup/wiki/1.-Change-Admin-password)
