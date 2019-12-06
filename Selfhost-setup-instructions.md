@@ -4,8 +4,8 @@
 3. Acquire your server's certificate [encoded value and thumbprint](https://github.com/expertchoice/selfhost-setup/wiki/Machine-Certificates)
 4. [Configure and install Comparion](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file)
 5. [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
-
+<br>
 
 **Existing Installations**
 1. [How to upgrade the Application and license](https://github.com/expertchoice/selfhost-setup/wiki/How-to-upgrade-the-Application-and-license)<br>
-2. [How to apply a new license file (not part of initial install)](https://github.com/expertchoice/selfhost-setup/wiki/7.-How-to-apply-a-new-license-file)
+2. [How to apply a new license file](https://github.com/expertchoice/selfhost-setup/wiki/7.-How-to-apply-a-new-license-file)
