@@ -1,4 +1,4 @@
-1. Replace the instances `comparion.example.com` of your FQDN, eg. `comparion.acme.org` in the `setup.ini`file.
+1. Replace the instances `comparion.example.com` of your FQDN fully qualified domain name), eg. `comparion.acme.org` in the `setup.ini`file.
 2. Set the `DB_COMPARION` value to the name you wish to call your Comparion database.
 3. Leave `OPTIONS_ForceSSL` set to 0 until you get the system running.  Afterwards you can change this value to 1, run the `SelfHostSetup.ps1` script again and then manually install your SSL certificate for this site.  This will force all http requests to be redirected to https.
 4. Comparion requires access to an SMTP server to send emails to users.  Enter the values for the `SMTP_` sections accordingly.  You may have to experiment with changing `SMTP_UseSSL` from 1 to 0 depending upon your SMTP server.
