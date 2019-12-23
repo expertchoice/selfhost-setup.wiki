@@ -1,5 +1,5 @@
 1.	Open up a browser and browse to the URL you specified for your Comparion installation in the previous step, “Configure the Comparion setup file”.
-2.	In the URL, remove anything after the single forward slash / with the word install<br>
+2.	Add _/install_ to the end of the URL<br>
 a.	For example, Subdomain.PrimaryDomain.TopLevelDomain/install
 3.	Press Enter; the Install Databases page will display
 4.	Click the Create Database(s) button; it will take a few seconds to create the databases
