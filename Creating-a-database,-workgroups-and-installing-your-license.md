@@ -7,7 +7,7 @@ a.	For example, Subdomain.PrimaryDomain.TopLevelDomain/install
 6.	Click the Choose File button and browse to where you saved your license file and select it
 7.	Enter the license key that was given to you and click OK<br>
 a.	setup of the system workgroup is now complete<br>
-b.	The system workgroup is required, but you’ll not re-visit it again
+b.	The system workgroup is required, but you’ll not re-visit it again, except to apply renewal license(s)
 8.	Answer yes to the Add new workgroup prompt
 9.	Enter a title for your workgroup
 10.	Enter the workgroup manager<br>
