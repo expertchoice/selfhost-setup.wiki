@@ -7,7 +7,7 @@ You can use any version of SQL Server, including SQL Express.  Regardless of whi
 
 You should use a "mixed mode" install, which will allow you to access the server with either _Windows Authentication_ which doesn't require you to specify a username or password in the Comparion configuration file, or _SQL Server Authentication_ which allows you to specify a username and password.  Both methods should work however, we've noticed that due to various network policies, Windows Authentication is more problematic to use.
 
-After you've configured your IIS and SQL Server, you need to extract the Comparion Application to your machine hosting IIS.  We suggest you create a directory called **C:\Websites** and extract all versions of Comparion provided to you in this directory, in order to save previous versions of the applications in case you need to roll back.  So an example of three different versions on your system might look like:
+After you've configured your SQL Server, extract the Comparion Application to your machine hosting IIS.  We suggest you create a directory called **C:\Websites** and extract all versions of Comparion provided to you in this directory, in order to save previous versions of the applications in case you need to roll back.  So an example of three different versions on your system might look like:
 
 >     C:\Websites
 >         5.70.016.32132PS-SH
