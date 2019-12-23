@@ -5,7 +5,7 @@ a.	For example, Subdomain.PrimaryDomain.TopLevelDomain/install
 4.	Click the Create Database(s) button; it will take a few seconds to create the databases
 5.	Establish the Admin password
 6.	Click the Choose File button and browse to where you saved your license file and select it
-7.	Enter the license key that was given to you and click OK
+7.	Enter the license key that was given to you and click OK<br>
 a.	setup of the system workgroup is now complete<br>
 b.	The system workgroup is required, but you’ll not re-visit it again
 8.	Answer yes to the Add new workgroup prompt
