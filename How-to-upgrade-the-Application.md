@@ -1,6 +1,6 @@
 ### Upgrading Comparion
 
-To upgrade Comparion, extract the contents of the new zip you received to your **C:\Websites** directory and keep the path name.   So if your zip file is named **5.70.016.45531PS-SH.zip** your **C:\Websites** directory could look like this, shown with 4 different versions in total, 5.70.016.45531PS-SH being the latest.
+To upgrade Comparion, extract the contents of the new zip you received to your **C:\Websites** directory.   For example, if your zip file is named **5.70.016.45531PS-SH.zip** your **C:\Websites** directory could look like this, shown with 4 different versions in total, 5.70.016.45531PS-SH being the latest.
 
 >     C:\Websites
 >         5.70.016.32132PS-SH
@@ -8,7 +8,9 @@ To upgrade Comparion, extract the contents of the new zip you received to your *
 >         5.70.116.44351PS-SH
 >         5.70.216.45531PS-SH
 
-Open up the `setup.ini` file in the directory that is currently installed (the old/existing version).  If you open Comparion, you should see the version number in the bottom right corner of the web page.  This will let you know which directory to examine.  Now open up the `setup.ini` in the directory of the latest version you extracted (the new version).  Copy all of the values `[setup]` from the old version and paste those over the values in `[setup]` in the new version.  
+Open up the `setup.ini` file in the directory that you are currently running Comparion from (the old/existing version). If you're not sure which version of Comparion you are currently running, when you log into Comparion, look for the version number in the bottom right corner of the web page. 
+
+Now open up the `setup.ini` in the directory of the latest version you just extracted (the new version).  Copy all of the values `[setup]` from the old version and paste those over the values in `[setup]` in the new version.  
 
 **It is very important you do not overwrite the items in the `[info]` section.**  If you do overwrite these, your system will show the installed version incorrectly.
 
