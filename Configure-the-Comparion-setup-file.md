@@ -69,9 +69,14 @@
 >     RNumberOfWorkers=
 >     RServicePlanSize=
 
-To install Comparion, make sure you save `setup.ini`, and then open a Powershell prompt with elevated Administrator privileges.  Navigate to the install directory where `SelfHostSetup.ps1` is located.  Make sure your system can run powershell signed scripts, but executing `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`.  Execute `./SelfHostSetup.ps1'.  Ignore any errors or warnings.  After it is finished, browse to http://FQDN that you specified in step 1.  It may take a while for the system to initialize and detect no datbase is found.  This is normal.  If you make a mistake in setting a value in `setup.ini`, simple fix it, save and run the powershell script again.
-
-When receiving an update, you can simply unzip the package you received next to your current version.  Manually copy over the values you entered from your existing `setup.ini` file to the new one.  Or use a program like WinMerge which allows you to see the differences and copy them over.  Make sure you don't overwrite either of the `INFO_` settings, as that will display the wrong software version.
+To install Comparion, 
+* make sure you save `setup.ini`, and then 
+* open a Powershell prompt with elevated Administrator privileges.  
+* Navigate to the install directory where `SelfHostSetup.ps1` is located.  
+* Make sure your system can run powershell signed scripts by executing `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`.  
+* Execute `./SelfHostSetup.ps1'.  Ignore any errors or warnings.  
+* After it is finished, browse to http://FQDN that you specified in step 1.  
+* It may take a while for the system to initialize and detect no datbase is found.  This is normal.  If you make a mistake in setting a value in `setup.ini`, simple fix it, save and run the powershell script again.
 
 **Next:** [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
 
