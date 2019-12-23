@@ -10,8 +10,7 @@ To upgrade Comparion, extract the contents of the new zip you received to your *
 
 Open up the `setup.ini` file in the directory that you are currently running Comparion from (the old/existing version). If you're not sure which version of Comparion you are currently running, when you log into Comparion, look for the version number in the bottom right corner of the web page. 
 
-Now open up the `setup.ini` in the directory of the latest version you just extracted (the new version).  Copy all of the values `[setup]` from the old version and paste those over the values in `[setup]` in the new version.  
-
+Now open up the `setup.ini` in the directory of the latest version you just extracted (the new version).  Copy all of the values from the `[setup]` section  and paste those over the values in `[setup]` section in the new version.  
 **It is very important you do not overwrite the items in the `[info]` section.**  If you do overwrite these, your system will show the installed version incorrectly.
 
 Save the new `setup.ini` file.
