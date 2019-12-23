@@ -3,6 +3,7 @@
 * Windows Server 2012 R2 (and above)
 * SQL Server 2012 (and above)
 * Windows IIS (Internet Information Services) must be enabled
+* Server Manager must be installed
 
 You can use any version of SQL Server, including SQL Express.  Regardless of which version you choose, we **strongly recommend** you choose to install a "default" instance over a "named instance".  A default instance is accessed just by using the machine name, e.g. **acme-sql-server** would be accessed with _SQL Management Studio_ by entering **acme-sql-server** into the **server name** field.  A named instance would be accessed by entering **acme-sql-server\SQLExpress**.
 
