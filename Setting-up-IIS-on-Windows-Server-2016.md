@@ -6,6 +6,8 @@ After the installation finishes, then add the following roles and features:
 
 ![Adding Roles (second time)](https://github.com/expertchoice/selfhost-setup/blob/master/Roles%202.png)
 
+To verify that IIS is operating, open up any browser and paste **http://localhost/** into the web address and press Enter. The Windows Internet Information Services Welcome page should load. If you do not see the Windows Internet Information Services Welcome page, then do not proceed. Your Expert Choice installation consultant may ask for a screen shot of your the Windows Internet Information Services Welcome page.  
+
 **Next:** Acquire your server's certificate [encoded value and thumbprint](https://github.com/expertchoice/selfhost-setup/wiki/Machine-Certificates)
 
 [Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
