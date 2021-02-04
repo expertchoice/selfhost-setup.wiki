@@ -8,7 +8,9 @@ Possible causes:
 * The SelfHostSetup.ps1 script fails to create the site. new sites can be added through the IIS GUI. Click on "Add Website" and fill in the form.
 
 **Webserver cannot access database**
-* You may see an error message near the bottom of the page in the middle. Hover your cursor over the error message to see a more detailed explanation of the error in a tooltip.
+* If the website does load, you may see an error message near the bottom of the page in the middle. Hover your cursor over the error message to see a more detailed explanation of the error in a tooltip.
+
+
 * Database address or credentials are incorrect.
 
 **General**
