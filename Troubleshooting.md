@@ -4,19 +4,12 @@ What could go wrong?
 
 Possible causes:
 * You might not have access to the webserver. Try pinging it.
-* IIS not installed or not configured properly. From the server with IIS on it, browse to http://localhost. If IIS is running, a "hello world" type page
-will load
-*
-
-
-**SelfHostSetup.ps1 fails to add site to IIS**
-* new sites can be added through the IIS GUI. Click on "Add Website" and fill in the form.
+* IIS not installed or not configured properly. From the webserver with IIS on it, browse to http://localhost. If IIS is running, a "hello world" type page will load
+* The SelfHostSetup.ps1 script fails to create the site. new sites can be added through the IIS GUI. Click on "Add Website" and fill in the form.
 
 **Webserver cannot access database**
-
-
-**database address or credentials are incorrect**
-
+* You may see an error message near the bottom of the page in the middle. Hover your cursor over the error message to see a more detailed explanation of the error in a tooltip.
+* Database address or credentials are incorrect.
 
 **General**
 There are three main configuration files:
