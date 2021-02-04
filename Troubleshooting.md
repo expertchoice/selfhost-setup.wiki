@@ -16,6 +16,6 @@ What could go wrong?
 * appSettings.config - Check this file when troubleshooting to make sure the values are correct.
 * connections.config - Check this file when troubleshooting to make sure the values are correct.
 
-[Previous](https://github.com/expertchoice/selfhost-setup/wiki/Install-Expert-Choice-Self-host-instance)
+[Installation](https://github.com/expertchoice/selfhost-setup/wiki/Install-Expert-Choice-Self-host-instance)
 
 [Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
