@@ -1,5 +1,9 @@
 What could go wrong?
 
+**Site at the FQDN specified in the setup.ini doesn't load or is not found**
+
+
+
 **SelfHostSetup.ps1 fails to add site to IIS**
 * new sites can be added through the IIS GUI. Click on "Add Website" and fill in the form.
 
