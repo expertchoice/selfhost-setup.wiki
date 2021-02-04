@@ -19,7 +19,7 @@ Put this entire value after **WCERT_THUMBPRINT=** to get something like:
 
 Take both of these values and replace the blank entries in `setup.ini` under the `[setup]' section.
 
-**Next:** [Configure and install Comparion](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file)
+**Next:** [Configuration](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file)
 
 **Previous:** [Setting up IIS](https://github.com/expertchoice/selfhost-setup/wiki/Setting-up-IIS-on-Windows-Server-2016)
 
