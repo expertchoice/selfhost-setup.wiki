@@ -12,4 +12,4 @@ To verify that IIS is operating, open up any browser and paste **http://localhos
 
 **Previous:** [Prerequisites](https://github.com/expertchoice/selfhost-setup/wiki/Prerequisites)
 
-[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Table-of-contents-for-Expert-Choice-self-host-setup)
