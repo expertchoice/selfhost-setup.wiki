@@ -2,7 +2,6 @@ What could go wrong?
 
 **Site at the FQDN specified in the setup.ini doesn't load or is not found**
 
-Possible causes:
 * You might not have access to the webserver. Try pinging it.
 * IIS not installed or not configured properly. From the webserver with IIS on it, browse to http://localhost. If IIS is running, a "hello world" type page will load
 * The SelfHostSetup.ps1 script fails to create the site. new sites can be added through the IIS GUI. Click on "Add Website" and fill in the form.
