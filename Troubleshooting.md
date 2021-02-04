@@ -3,3 +3,6 @@ If the new
 
 
 If after running SelfHostSetup.ps1 you don't see the new website
+
+
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
