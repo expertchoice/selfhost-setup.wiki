@@ -23,4 +23,4 @@ Take both of these values and replace the blank entries in `setup.ini` under the
 
 **Previous:** [Setting up IIS](https://github.com/expertchoice/selfhost-setup/wiki/Setting-up-IIS-on-Windows-Server-2016)
 
-[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Table-of-contents-for-Expert-Choice-self-host-setup)
