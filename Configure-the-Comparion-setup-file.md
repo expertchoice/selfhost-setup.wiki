@@ -80,4 +80,6 @@ To install Comparion,
 
 **Next:** [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
 
+**Previous:** [Machine Certificates](https://github.com/expertchoice/selfhost-setup/wiki/Machine-Certificates)
+
 [Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
