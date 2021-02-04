@@ -22,6 +22,6 @@ There are three main configuration files:
 * connections.config (in application folder) - - this file is updated by SelfHostSetup.ps1. Check this file when troubleshooting to make sure the values are correct.
  
 
-[Previous](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file)
+[Previous](hhttps://github.com/expertchoice/selfhost-setup/wiki/Install-Expert-Choice-Self-host-instance)
 
 [Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
