@@ -12,14 +12,10 @@ Possible causes:
 * Database address or credentials are incorrect.
 * Database is not yet created. Go to [this step](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license) for instructions on how to create it.
 
-**General**
-There are three main configuration files:
-* setup.ini - contains most configuration items, and is used by SelfHostSetup.ps1 to update these configuration files:
-
-
-* appSettings.config (in application folder) - this file is updated by SelfHostSetup.ps1. Check this file when troubleshooting to make sure the values are correct.
-* connections.config (in application folder) - - this file is updated by SelfHostSetup.ps1. Check this file when troubleshooting to make sure the values are correct.
- 
+**About Setup and Config Files**
+* setup.ini - contains most configuration items, and is used by SelfHostSetup.ps1 to update the configuration files located in the Application folder.
+* appSettings.config - Check this file when troubleshooting to make sure the values are correct.
+* connections.config - Check this file when troubleshooting to make sure the values are correct.
 
 [Previous](https://github.com/expertchoice/selfhost-setup/wiki/Install-Expert-Choice-Self-host-instance)
 
