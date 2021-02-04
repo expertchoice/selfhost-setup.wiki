@@ -1,4 +1,4 @@
-### Comparion prerequisites
+### Expert Choice Self-host prerequisites
 
 * Windows Server 2012 R2 (and above)
 * SQL Server 2012 (and above)
