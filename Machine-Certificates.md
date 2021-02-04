@@ -21,4 +21,6 @@ Take both of these values and replace the blank entries in `setup.ini` under the
 
 **Next:** [Configure and install Comparion](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file)
 
+**Previous:** [Setting up IIS](https://github.com/expertchoice/selfhost-setup/wiki/Setting-up-IIS-on-Windows-Server-2016)
+
 [Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
