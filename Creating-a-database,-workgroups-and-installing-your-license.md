@@ -22,7 +22,7 @@ a.	You can choose to Generate a Random Password, which will be emailed to the Wo
 b.	You can choose to manually set a password.
 16.	Comparion is now set up for use. The workgroup manager can log in and add additional participants, models, etc.
 
-**Previous:** (https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file)
+**Previous:** https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file
  
 [How to change the admin password](https://github.com/expertchoice/selfhost-setup/wiki/1.-Change-Admin-password)
 
