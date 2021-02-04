@@ -26,4 +26,4 @@ b.	You can choose to manually set a password.
  
 [How to change the admin password](https://github.com/expertchoice/selfhost-setup/wiki/1.-Change-Admin-password)
 
-[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Table-of-contents-for-Expert-Choice-self-host-setup)
