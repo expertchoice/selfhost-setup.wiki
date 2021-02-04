@@ -10,6 +10,6 @@ To install Comparion,
 
 **Next:** [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
 
-**Previous:** [Machine Certificates](https://github.com/expertchoice/selfhost-setup/wiki/Machine-Certificates)
+**Previous:** [Configuration](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-setup.ini)
 
 [Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Table-of-contents-for-Expert-Choice-self-host-setup)
