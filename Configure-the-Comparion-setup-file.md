@@ -77,7 +77,7 @@ To install Comparion,
 * Execute `./SelfHostSetup.ps1'.  Two or three errors is normal; errors all the way through is not normal.    
 * After it is finished, browse to http://FQDN that you specified in step 1.  
 * It may take a while for the system to initialize and detect no database is found. This is normal. 
-* If the site does not load, refer to this [Troubleshooting](https://github.com/expertchoice/selfhost-setup/wiki/Troubleshooting)
+* If the site does not load, refer to this [Troubleshooting](https://github.com/expertchoice/selfhost-setup/wiki/Troubleshooting) page.
 
 **Next:** [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
 
