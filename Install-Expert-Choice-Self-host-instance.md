@@ -7,3 +7,9 @@ To install Comparion,
 * After it is finished, browse to http://FQDN that you specified in step 1.  
 * It may take a while for the system to initialize and detect no database is found. This is normal. 
 * If the site does not load, refer to this [Troubleshooting](https://github.com/expertchoice/selfhost-setup/wiki/Troubleshooting) page.
+
+**Next:** [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
+
+**Previous:** [Machine Certificates](https://github.com/expertchoice/selfhost-setup/wiki/Machine-Certificates)
+
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Table-of-contents-for-Expert-Choice-self-host-setup)
