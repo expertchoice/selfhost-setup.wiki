@@ -8,7 +8,7 @@ To install Comparion,
 * It may take a while for the system to initialize and detect no database is found. This is normal; 
 * If the site does not load, refer to this [Troubleshooting](https://github.com/expertchoice/selfhost-setup/wiki/Troubleshooting) page.
 
-**Previous:** [Configuration]()
+**Previous:** [Configuration](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-setup.ini)
  
 **Next:** [Setup for usage]()
 
