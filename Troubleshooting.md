@@ -1,6 +1,9 @@
 What could go wrong?
 
 **Site at the FQDN specified in the setup.ini doesn't load or is not found**
+Possible causes:
+* You might not have access to the webserver. Try pinging it.
+* IIS not installed or not configured properly. From the server with IIS on it, browse to 
 
 
 
