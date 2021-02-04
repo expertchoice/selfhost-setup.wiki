@@ -1,5 +1,5 @@
 To install Comparion, 
-* make sure you save `setup.ini`, and then 
+* make sure you have saved `setup.ini`, and then 
 * open a Powershell prompt with elevated Administrator privileges.  
 * Navigate to the install directory where `SelfHostSetup.ps1` is located.  
 * Make sure your system can run powershell signed scripts by executing `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`.  
