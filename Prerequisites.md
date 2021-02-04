@@ -22,4 +22,4 @@ After you've configured your SQL Server, extract the Comparion Application to yo
 
 **Next:** [Setup IIS by using the Server Manager to add roles and features](https://github.com/expertchoice/selfhost-setup/wiki/Setting-up-IIS-on-Windows-Server-2016)
 
-[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Table-of-contents-for-Expert-Choice-self-host-setup)
