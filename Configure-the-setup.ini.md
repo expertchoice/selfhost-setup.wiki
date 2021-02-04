@@ -69,10 +69,6 @@
 >     RNumberOfWorkers=
 >     RServicePlanSize=
 
-
-
-**Next:** [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
-
 **Next:** [Install the self-host](https://github.com/expertchoice/selfhost-setup/wiki/Install-Expert-Choice-Self-host-instance)
 
 **Previous:** [Machine Certificates](https://github.com/expertchoice/selfhost-setup/wiki/Machine-Certificates)
