@@ -4,4 +4,4 @@ Welcome to the Expert Choice selfhost-setup wiki. This documentation can help yo
 * Upgrade the software in your existing self-host instance; or
 * Change the admin password
 
-[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Table-of-contents-for-Expert-Choice-self-host-setup)
