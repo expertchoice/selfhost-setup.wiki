@@ -9,7 +9,7 @@ What could go wrong?
 * database address or credentials are incorrect
 
 
-###General
+##General
 There are three main configuration files:
 * setup.ini - contains most configuration items
 * appSettings.config (in application folder) - this file is updated by SelfHostSetup.ps1. Check this file when troubleshooting to make sure the values are correct.
