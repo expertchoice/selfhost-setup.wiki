@@ -4,8 +4,9 @@ What could go wrong?
 
 Possible causes:
 * You might not have access to the webserver. Try pinging it.
-* IIS not installed or not configured properly. From the server with IIS on it, browse to 
-
+* IIS not installed or not configured properly. From the server with IIS on it, browse to http://localhost. If IIS is running, a "hello world" type page
+will load
+*
 
 
 **SelfHostSetup.ps1 fails to add site to IIS**
