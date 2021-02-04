@@ -10,6 +10,6 @@ To verify that IIS is operating, open up any browser and paste **http://localhos
 
 **Next:** Acquire your server's certificate [encoded value and thumbprint](https://github.com/expertchoice/selfhost-setup/wiki/Machine-Certificates)
 
-**Previous** [Prerequisites](https://github.com/expertchoice/selfhost-setup/wiki/Prerequisites)
+**Previous:** [Prerequisites](https://github.com/expertchoice/selfhost-setup/wiki/Prerequisites)
 
 [Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
