@@ -4,6 +4,6 @@ If the new
 
 If after running SelfHostSetup.ps1 you don't see the new website
 
+[Previous](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-Comparion-setup-file)
 
 [Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
-[Previous](https://github.com/expertchoice/selfhost-setup/wiki/troubleshooting)
