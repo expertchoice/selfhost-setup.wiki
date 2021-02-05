@@ -1,5 +1,5 @@
-Welcome to the Expert Choice selfhost-setup wiki. This documentation can help you to:
-* Do a clean install of a new selfhost instance;
+Welcome to the Expert Choice self-host setup wiki. This documentation can help you to:
+* Do a clean install of a new self-host instance;
 * Apply a new license to workgroups in a self-host instance;
 * Upgrade the software in your existing self-host instance; or
 * Change the admin password
