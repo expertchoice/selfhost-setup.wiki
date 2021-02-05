@@ -5,6 +5,7 @@ What could go wrong?
 * You might not have access to the webserver. Try pinging it.
 * IIS not installed or not configured properly. From the webserver with IIS on it, browse to http://localhost. If IIS is running, a "hello world" type page will load
 * The SelfHostSetup.ps1 script fails to create the site. Run IIS manager and attempt to verify the existence of the site. If the site does not exist, new sites can be added through the IIS GUI. Click on "Add Website" and fill in the form.
+* After changing some configuration values the website needs to be restarted from IIS Manager.
 
 **Webserver cannot access database**
 * If the website does load, you may see an error message near the bottom of the page in the middle. Hover your cursor over the error message to see a more detailed explanation of the error in a tooltip.
