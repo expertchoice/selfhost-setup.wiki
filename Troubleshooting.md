@@ -8,7 +8,7 @@ What could go wrong?
 * After changing some configuration values the website needs to be restarted from IIS Manager.
 
 **Webserver cannot access database**
-* If the website does load, you may see an error message near the bottom of the page in the middle. Hover your cursor over the error message to see a more detailed explanation of the error in a tooltip.
+* If the website does load, you may see an error message near the bottom of the page in the middle. Hover your mouse over the error message to see a more detailed explanation of the error.
 * Database address or credentials are incorrect.
 * Database is not yet created. Go to [this step](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license) for instructions on how to create it.
 
