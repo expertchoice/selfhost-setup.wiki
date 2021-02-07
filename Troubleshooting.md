@@ -12,6 +12,10 @@ What could go wrong?
 * Database address or credentials are incorrect.
 * Database is not yet created. Go to [this step](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license) for instructions on how to create it.
 
+**Resources not loaded**
+* Make sure IUSR_* permissions include the /DocMedia folder
+* Make sure the DocMedia folder is not empty 
+
 **About Setup and Config Files**
 * setup.ini - contains configuration items, and is used by SelfHostSetup.ps1 to update the configuration files located in the Application folder.
 * appSettings.config - Check this file when troubleshooting to make sure the values are correct.
