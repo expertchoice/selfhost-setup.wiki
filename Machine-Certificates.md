@@ -1,6 +1,9 @@
-You should have your own machine certificate, but if not you can create a self-generated certificate by running
+You should have your own machine certificate, but if not you can create a self-generated certificate.
 
-> Certs/MakeCerts.ps1
+To create a self-generated certificate:
+*Start Powershell with administrator privileges
+*Navigate to the Certs folder which contained in the main folder of the software.
+*type the following into Powershell: .\MakeCerts.ps1
 
 Enter a password (the same one) for each prompt.  When finished it will open a notepad with the certificate encoded value and thumbprint.   You can replace the blank entries in `setup.ini` with these lines under the `[setup]' section.
 
