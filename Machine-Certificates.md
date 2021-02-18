@@ -7,7 +7,7 @@ To create a self-generated certificate:
 
 Enter a password (the same one) for each prompt.  When finished it will open a notepad with the certificate encoded value and thumbprint.   You can replace the blank entries in `setup.ini` with these lines under the `[setup]' section.
 
-## If you are using an existing certificate (and not generating a new one above), follow these directions:
+### If you are using an existing certificate (and not generating a new one above), follow these directions:
 
 To get the certificate encoded value and thumbprint from a machine certificate (self generated or not), open the MMC snap-in and select "Certificates" for the local computer.  Under Certificates (Local Computer)/Personal/Certificates there should be your machine certificate.  Right click that and select All Tasks | Export (don't export private key) and then export the file as Base 64.  Open that file up in an advancced text editor like Notepad++ and delete the certificate header and footer.  Next remove the CRLF (\r\n) characters to get the certificate encoded value on one line.  Put this string after **WCERT_encodedvalue=** to get something like:
 
