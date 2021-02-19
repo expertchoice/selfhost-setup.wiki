@@ -23,4 +23,4 @@ What could go wrong?
 
 [Installation](https://github.com/expertchoice/selfhost-setup/wiki/Install-Expert-Choice-Self-host-instance)
 
-[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Selfhost-setup-instructions)
+[Table of Contents](https://github.com/expertchoice/selfhost-setup/wiki/Table-of-contents-for-Expert-Choice-self-host-setup)
