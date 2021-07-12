@@ -13,4 +13,4 @@
 
 **New or Existing Installations**
 1. [Change Admin password](https://github.com/expertchoice/selfhost-setup/wiki/1.-Change-Admin-password)
-2. [Set password policy](https://github.com/expertchoice/selfhost-setup/wiki/2.-Check-password-policy-options)
+2. [Set password policy](https://github.com/expertchoice/selfhost-setup/wiki/2.-Set-password-policy)
