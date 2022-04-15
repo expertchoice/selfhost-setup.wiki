@@ -1,7 +1,7 @@
 ### Expert Choice Self-host prerequisites
 
-* Windows Server 2012 R2 (and above)
-* SQL Server 2012 (and above)
+* Windows Server 2016 (and above) -or- for isolated computers such as laptops, we can install on Windows 10.
+* SQL Server 2008 (and above)
 * Windows IIS (Internet Information Services) must be enabled
 * If not already installed, Server Manager must be installed<br>
 &nbsp;&nbsp;&nbsp;_Settings | Apps | Manage optional features | Add a feature | RSAT: Server Manager | Install_<br>
