@@ -1,0 +1,1 @@
+## Encrypt credentials in config files (Optional)
