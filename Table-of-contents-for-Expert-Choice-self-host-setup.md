@@ -5,7 +5,8 @@
 4. [Configuration](https://github.com/expertchoice/selfhost-setup/wiki/Configure-the-setup.ini)
 5. [Installation](https://github.com/expertchoice/selfhost-setup/wiki/Install-the-Expert-Choice-Self-host-instance)
 6. [Troubleshooting](https://github.com/expertchoice/selfhost-setup/wiki/Troubleshooting)
-7. [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
+7. [Encrypt credentials in config files (Optional)
+8. [Setup Comparion for usage](https://github.com/expertchoice/selfhost-setup/wiki/Creating-a-database,-workgroups-and-installing-your-license)
 
 **Existing Installations**
 1. [Upgrade the Application](https://github.com/expertchoice/selfhost-setup/wiki/How-to-upgrade-the-Application)<br>
