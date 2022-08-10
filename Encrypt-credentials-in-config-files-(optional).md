@@ -1,1 +1,1 @@
-## Encrypt credentials in config files (Optional)
+To encrypt the login credentials that are contained in the config files, follow this procedure:
